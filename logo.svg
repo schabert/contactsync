@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="ContactSync">
+  <rect width="512" height="512" rx="112" fill="#1F1B3A"/>
+  <!-- faint sheet cells -->
+  <g stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="6">
+    <path d="M0 170H512M0 342H512M170 0V512M342 0V512"/>
+  </g>
+  <!-- sync ring: two arcs chasing each other -->
+  <g fill="none" stroke-width="34" stroke-linecap="round">
+    <path d="M101 211 A161 161 0 0 1 385 154" stroke="#FF6F61"/>
+    <path d="M411 301 A161 161 0 0 1 127 358" stroke="#2FD3B5"/>
+  </g>
+  <path d="M424 201 L353 168 L409 121 Z" fill="#FF6F61"/>
+  <path d="M88 311 L159 344 L103 391 Z" fill="#2FD3B5"/>
+  <!-- two people, overlapping -->
+  <g transform="translate(256 262) scale(.82) translate(-258 -267)">
+  <g fill="#FF6F61"><circle cx="222" cy="220" r="40"/><path d="M152 346c0-44 31-72 70-72s70 28 70 72z"/></g>
+  <g fill="#2FD3B5" stroke="#1F1B3A" stroke-width="10"><circle cx="300" cy="238" r="34"/><path d="M237 354c0-40 28-64 63-64s63 24 63 64z"/></g>
+  </g>
+</svg>
