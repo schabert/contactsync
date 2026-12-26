@@ -1,19 +1,19 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ContactSync – Datenschutzerklärung</title><link rel="icon" href="logo.svg"><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1F1B3A}img{width:96px;height:96px}h1{line-height:1.2}@media(prefers-color-scheme:dark){body{background:#14122a;color:#eceaf6}a{color:#2FD3B5}}</style></head><body>
-<img src="logo.svg" alt="ContactSync Logo">
-<h1>Datenschutzerklärung</h1>
-<p>Stand: 25.12.2026. ContactSync wird privat und nicht kommerziell von seinem Betreiber für die eigene Familie genutzt.</p>
-<h2>Kurz gesagt</h2>
-<p>Es gibt keinen eigenen Server und keine eigene Datenbank. Kontaktdaten bleiben in den Google-Konten der Teilnehmer und in einem Google Sheet, das unter ihnen geteilt ist. Daten werden nicht verkauft, nicht für Werbung genutzt und nicht zum Training von Modellen verwendet.</p>
-<h2>Synchronisierung</h2>
-<p>Das Script läuft in Google Apps Script unter dem Konto jedes Teilnehmers. Es liest und ändert dessen Google Kontakte und das gemeinsame Sheet (inklusive Fotos, E-Mail-Adresse des Kontos, Protokoll und Papierkorb im Sheet). Teilnehmer sehen die Daten im geteilten Sheet.</p>
-<h2>Optionale Verbesserungsvorschläge</h2>
-<p>Ein zweites Script läuft nur im Konto des Betreibers und nur, wenn er es einrichtet. Es liest dessen Gmail, um Adresse, Telefonnummer und Firma aus E-Mail-Signaturen vorzuschlagen. Die Ergebnisse stehen nur im Sheet. Für die Foto-Suche wird ein MD5-Hash der E-Mail-Adresse eines Kontakts an <a href="https://gravatar.com">Gravatar</a> (Automattic) gesendet. Bild-Adressen, die als Kontaktfoto eingetragen sind, werden von ihrem Server geladen.</p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ContactSync – Privacy Policy</title><link rel="icon" href="logo.svg"><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1F1B3A}img{width:96px;height:96px}h1{line-height:1.2}@media(prefers-color-scheme:dark){body{background:#14122a;color:#eceaf6}a{color:#2FD3B5}}</style></head><body>
+<img src="logo.svg" alt="ContactSync logo">
+<h1>Privacy Policy</h1>
+<p>Last updated: 26 December 2026. ContactSync is used privately and non-commercially by its operator for their own family.</p>
+<h2>In short</h2>
+<p>There is no server and no database of our own. Contact data stays in the participants' Google accounts and in a Google Sheet shared among them. Data is not sold, not used for advertising and not used to train models.</p>
+<h2>Synchronisation</h2>
+<p>The script runs in Google Apps Script under each participant's account. It reads and changes that account's Google Contacts and the shared Sheet (including photos, the account's e-mail address, and the log and trash tabs in the Sheet). Participants can see the data in the shared Sheet.</p>
+<h2>Optional improvement suggestions</h2>
+<p>A second script runs only in the operator's account, and only if the operator sets it up. It reads the operator's Gmail to suggest addresses, phone numbers and companies found in e-mail signatures. The results are stored only in the Sheet. To look for photos, an MD5 hash of a contact's e-mail address is sent to <a href="https://gravatar.com">Gravatar</a> (Automattic). Image URLs entered as contact photos are loaded from their server.</p>
 <h2>ContactSync Deploy (OAuth)</h2>
-<p>Diese App hat nur das Recht <code>script.projects</code>, um Programmcode hochzuladen. Sie greift nicht auf Kontakte, E-Mails oder Drive-Dateien zu. Ihr Zugriffstoken liegt als verschlüsseltes Secret bei GitHub.</p>
-<h2>Google API Daten</h2>
-<p>Die Nutzung von Informationen aus Google APIs folgt der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
-<h2>Löschen und Widerruf</h2>
-<p>Der Zugriff lässt sich jederzeit unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> entziehen. Daten werden durch Löschen des Sheets und der Script-Trigger entfernt.</p>
-<h2>Kontakt</h2>
-<p>Fragen über <a href="https://github.com/schabert/contactsync/issues">GitHub Issues</a> (öffentlich, bitte keine persönlichen Daten eintragen).</p>
+<p>This app holds only the <code>script.projects</code> permission, to upload program code. It does not access contacts, e-mail or Drive files. Its access token is stored as an encrypted secret at GitHub.</p>
+<h2>Google API data</h2>
+<p>The use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Deletion and revocation</h2>
+<p>You can revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Data is removed by deleting the Sheet and the script triggers.</p>
+<h2>Contact</h2>
+<p>Send questions through <a href="https://github.com/schabert/contactsync/issues">GitHub Issues</a> (public, so please do not include personal data).</p>
 </body></html>
